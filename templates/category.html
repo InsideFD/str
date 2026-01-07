@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин - Категории</title>
+    <!-- ЛОКАЛЬНЫЙ Bootstrap CSS -->
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="/">Магазин</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Главная</a>
+                <a class="nav-link" href="/catalog">Каталог</a>
+                <a class="nav-link active" href="/category">Категории</a>
+                <a class="nav-link" href="/contacts">Контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Категории -->
+    <div class="container">
+        <h1 class="mb-4">Категории товаров</h1>
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">📱 Смартфоны и телефоны</h5>
+                        <p class="card-text">
+                            <strong>Цены от 15 990 ₽</strong><br>
+                            Apple iPhone, Samsung Galaxy, Xiaomi, Realme и другие бренды
+                        </p>
+                        <a href="#" class="btn btn-primary">Посмотреть 128 товаров</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">💻 Ноутбуки и компьютеры</h5>
+                        <p class="card-text">
+                            <strong>Цены от 29 990 ₽</strong><br>
+                            Игровые, офисные, ультрабуки, моноблоки и комплектующие
+                        </p>
+                        <a href="#" class="btn btn-primary">Посмотреть 96 товаров</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">🎧 Аудиотехника</h5>
+                        <p class="card-text">
+                            <strong>Цены от 1 990 ₽</strong><br>
+                            Наушники, колонки, саундбары, микрофоны и аудиоаксессуары
+                        </p>
+                        <a href="#" class="btn btn-primary">Посмотреть 74 товара</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">📺 Телевизоры и медиа</h5>
+                        <p class="card-text">
+                            <strong>Цены от 24 990 ₽</strong><br>
+                            4K, OLED, Smart TV, проекторы и домашние кинотеатры
+                        </p>
+                        <a href="#" class="btn btn-primary">Посмотреть 52 товара</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">🎮 Игры и консоли</h5>
+                        <p class="card-text">
+                            <strong>Цены от 2 990 ₽</strong><br>
+                            PlayStation, Xbox, Nintendo, игры и аксессуары для геймеров
+                        </p>
+                        <a href="#" class="btn btn-primary">Посмотреть 68 товаров</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">📷 Фото и видеотехника</h5>
+                        <p class="card-text">
+                            <strong>Цены от 8 990 ₽</strong><br>
+                            Зеркальные камеры, объективы, экшн-камеры и стабилизаторы
+                        </p>
+                        <a href="#" class="btn btn-primary">Посмотреть 41 товар</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Чекбоксы как в макете -->
+        <div class="mt-5 p-4 border rounded">
+            <h4 class="mb-3">Правила</h4>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="cat1">
+                <label class="form-check-label" for="cat1">Категории</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="cat2">
+                <label class="form-check-label" for="cat2">Заказы</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="cat3">
+                <label class="form-check-label" for="cat3">Контакты</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="mt-5 py-4 bg-light">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Магазин. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
