@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин - Главная</title>
+    <!-- ЛОКАЛЬНЫЙ Bootstrap CSS -->
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="/">Магазин</a>
+            <div class="navbar-nav">
+                <a class="nav-link active" href="/">Главная</a>
+                <a class="nav-link" href="/catalog">Каталог</a>
+                <a class="nav-link" href="/category">Категории</a>
+                <a class="nav-link" href="/contacts">Контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <div class="container">
+        <div class="p-5 mb-4 bg-primary text-white rounded-3">
+            <div class="container-fluid py-5 text-center">
+                <h1 class="display-5 fw-bold">Вы находитесь на сайте, предназначенном для продажи товаров.</h1>
+                <p class="fs-4">Лучшие товары по отличным ценам</p>
+                <a href="/catalog" class="btn btn-light btn-lg">Перейти к покупкам</a>
+            </div>
+        </div>
+
+        <!-- Карточки товаров -->
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Товар 1 -->
+            <div class="col">
+                <div class="card h-100 shadow text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Смартфон Galaxy S23</h5>
+                        <h2 class="card-text text-primary">89 990 ₽</h2>
+                        <p class="card-text">
+                            6.8" Dynamic AMOLED дисплей<br>
+                            256 ГБ памяти<br>
+                            Камера 200 МП<br>
+                            Батарея 5000 мАч<br>
+                            2 года гарантии
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Товар 2 -->
+            <div class="col">
+                <div class="card h-100 shadow text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Ноутбук Lenovo IdeaPad</h5>
+                        <h2 class="card-text text-primary">64 990 ₽</h2>
+                        <p class="card-text">
+                            15.6" Full HD дисплей<br>
+                            Intel Core i5<br>
+                            16 ГБ ОЗУ<br>
+                            512 ГБ SSD<br>
+                            Windows 11 Pro
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Товар 3 -->
+            <div class="col">
+                <div class="card h-100 shadow text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Наушники Sony WH-1000XM5</h5>
+                        <h2 class="card-text text-primary">34 990 ₽</h2>
+                        <p class="card-text">
+                            Активное шумоподавление<br>
+                            30 часов работы<br>
+                            Bluetooth 5.2<br>
+                            Сенсорное управление<br>
+                            Фирменный кейс
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="mt-5 py-4 bg-light">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Магазин. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

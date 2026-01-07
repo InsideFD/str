@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин - Контакты</title>
+    <!-- ЛОКАЛЬНЫЙ Bootstrap CSS -->
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="/">Магазин</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Главная</a>
+                <a class="nav-link" href="/catalog">Каталог</a>
+                <a class="nav-link" href="/category">Категории</a>
+                <a class="nav-link active" href="/contacts">Контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <h1 class="mb-4"># Контакты</h1>
+
+        <div class="row">
+            <div class="col-lg-8">
+                <h2>Наши контакты</h2>
+                <p class="lead">
+                    Добро пожаловать в наш интернет-магазин! Мы являемся одним из ведущих онлайн-ритейлеров
+                    электроники и бытовой техники в России. Наша миссия — предоставлять клиентам только
+                    качественные товары от проверенных производителей по доступным ценам.
+                </p>
+                <p>
+                    Мы работаем на рынке уже более 10 лет и за это время заслужили доверие тысяч покупателей.
+                    Наш магазин предлагает широкий ассортимент товаров: от смартфонов и ноутбуков до бытовой
+                    техники и аксессуаров. Все товары имеют официальную гарантию производителя.
+                </p>
+                <p>
+                    Наша команда состоит из опытных специалистов, которые всегда готовы помочь с выбором товара,
+                    ответить на вопросы о характеристиках и функционале. Мы тщательно проверяем каждый товар
+                    перед отправкой, чтобы вы получали только исправную технику.
+                </p>
+
+                <hr class="my-4">
+
+                <!-- Форма обратной связи -->
+                <h3 class="mb-3">Связаться с нами</h3>
+                <form action="/contacts" method="POST" class="mb-5">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Имя</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Сообщение</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" placeholder="Опишите ваш вопрос или проблему..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="p-4 mb-4 bg-light rounded-3">
+                    <h4 class="mb-3">Правила</h4>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" id="categories">
+                        <label class="form-check-label" for="categories">Категории</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" id="orders">
+                        <label class="form-check-label" for="orders">Заказы</label>
+                    </div>
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox" id="contacts">
+                        <label class="form-check-label" for="contacts">Контакты</label>
+                    </div>
+
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">График работы</h5>
+                            <p class="card-text">
+                                <strong>Телефон службы поддержки:</strong><br>
+                                +7 (924) 483-16-64 (бесплатно по России)<br><br>
+                                <strong>Часы работы:</strong><br>
+                                Пн-Пт: 9:00-21:00<br>
+                                Сб: 10:00-18:00<br>
+                                Вс: 11:00-16:00
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Наш адрес</h5>
+                            <p class="card-text">
+                                г. Москва, ул. Космическая, д. 1001<br>
+                                <strong>Email:</strong><br>
+                                info@magazin.ru<br>
+                                support@magazin.ru
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Доставка</h5>
+                            <p class="card-text">
+                                • Бесплатная доставка при заказе от 5 000 ₽<br>
+                                • Курьерская доставка по Москве — 1-2 дня<br>
+                                • Доставка по России — 3-7 дней<br>
+                                • Самовывоз из пунктов выдачи
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <button class="btn btn-outline-secondary w-100 mb-2">Выход</button>
+                        <div class="input-group">
+                            <span class="input-group-text">👤</span>
+                            <input type="text" class="form-control" placeholder="Пользователь" disabled>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="mt-5 py-4 bg-light">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Магазин. Все права защищены.</p>
+            <p class="text-muted mb-0">
+                Телефон: +7 (924) 483-16-64 | Email: info@magazin.ru |
+                Адрес: Москва, ул. Космическая, д. 1001
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
